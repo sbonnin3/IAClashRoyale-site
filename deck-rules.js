@@ -11,7 +11,7 @@
       if(parts.length>2) return null;
       const [name, mode = 'normal'] = parts;
       const card = cards.get(name);
-      if (!card || !['normal', 'evolution', 'hero'].includes(mode) || (mode === 'evolution' && !card.hasEvolution) || (mode === 'hero' && !card.hasHero)) return null;
+      if (!card || !['normal', 'evolution', 'hero'].includes(mode) || (mode === 'evolution' && (!card.hasEvolution || card.rarity === 'champion')) || (mode === 'hero' && !card.hasHero)) return null;
       return {...card, mode, key: key(name, mode), category: mode === 'evolution' ? 'evolution' : mode === 'hero' || card.rarity === 'champion' ? 'hero' : 'normal'};
     }
     function accepts(index, value) {
