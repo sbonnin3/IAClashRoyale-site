@@ -4,17 +4,16 @@ const path = require('node:path');
 const root = path.resolve(__dirname,'..');
 const dirIndex=process.argv.indexOf('--web-dir');
 const web = path.resolve(root,dirIndex<0?'web':process.argv[dirIndex+1]);
-const {sources,merge,validate} = require(path.join(web,'catalogue.js'));
+const {refresh} = require(path.join(web,'catalogue.js'));
 const read = file=>JSON.parse(fs.readFileSync(path.join(web,file),'utf8'));
-async function get(url, json = false) {
+async function get(url, json = true) {
   const response = await fetch(url,{signal:AbortSignal.timeout(30000)});
   if (!response.ok) throw new Error(`Source indisponible : HTTP ${response.status}`);
   return json ? response.json() : response.text();
 }
 async function main() {
   const existing = fs.existsSync(path.join(web,'catalogue.json')) ? read('catalogue.json') : {cards:read('data.json').cards};
-  const [snapshot,heroText] = await Promise.all([get(sources.cards,true),get(sources.heroes)]);
-  const catalogue = validate(existing.source==='https://api.clashroyale.com/v1/cards' && Date.parse(existing.sourceUpdatedAt)>Date.parse(snapshot.scrapedAt) ? existing : merge(snapshot,heroText,existing,read('catalogue-overrides.json')));
+  const catalogue = await refresh(get, existing, ()=>read('catalogue-overrides.json'));
   const requests = [];
   for (const card of catalogue.cards) {
     if (!fs.existsSync(path.join(web,card.image))) requests.push({card, dest:card.image, url:card.sourceImage});

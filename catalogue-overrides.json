@@ -1,12 +1,24 @@
 {
-  "verifiedAt": "2026-10-07",
+  "verifiedAt": "2026-12-10",
   "sources": [
     "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-shocktober/",
-    "https://supercell.com/en/games/clashroyale/blog/news/mid-march-update/"
+    "https://supercell.com/en/games/clashroyale/blog/news/mid-march-update/",
+    "https://supercell.com/en/games/clashroyale/fr/blog/release-notes/nouvelle-saison-combat-contre-l-esprit-des-fetes/"
   ],
   "cards": {
-    "Electro Wizard": {"hasHero": true},
-    "Electro Giant": {"hasEvolution": true}
+    "Electro Wizard": {
+      "hasHero": true
+    },
+    "Electro Giant": {
+      "hasEvolution": true
+    }
   },
-  "names": {"Minion Giant": "Géant gargouille", "Ronin": "Ronin"}
+  "names": {
+    "Minion Giant": "Géant gargouille",
+    "Ronin": "Ronin",
+    "Barbarian King": "Roi des barbares"
+  },
+  "pendingEvolutionReview": [
+    "Giant"
+  ]
 }
