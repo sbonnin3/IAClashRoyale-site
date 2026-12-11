@@ -12,7 +12,12 @@
   const preview=reference.length<=4?reference:Array.from({length:2},(_,i)=>{let sum=0;return {...(reference.find(row=>(sum+=row.weight)>=(i+.5)/2)||reference.at(-1)),weight:.5};});
   const memo=new Map();let tested=0;
   const against=(deck,enemies)=>core.predict(team?[own,deck]:deck,enemies).raw;
-  function score(deck,full=true){const key=signature(deck)+(full?'F':'P');if(!memo.has(key)){tested++;memo.set(key,(full?reference:preview).reduce((sum,row)=>sum+against(deck,row.decks)*row.weight,0));}return memo.get(key);}
+  // Only solo full pools use the exact bitset evaluator. Previews, specific
+  // opponents, and team counts keep the existing scalar/cached evaluation.
+  const fullPool=!team&&reference.length>4
+    ?core.weightedProbabilities(reference.map(row=>({deck:row.decks,weight:row.weight})))
+    :null;
+  function score(deck,full=true){const key=signature(deck)+(full?'F':'P');if(!memo.has(key)){tested++;memo.set(key,full&&fullPool?fullPool(deck):(full?reference:preview).reduce((sum,row)=>sum+against(deck,row.decks)*row.weight,0));}return memo.get(key);}
   const names=deck=>deck.filter(Boolean).map(key=>rules.entry(key).name);
   function availability(constraints={}){
    const cards=new Set(constraints.cards||[]),evos=new Set(constraints.evolutions||[]),heroes=new Set(constraints.heroes||[]);

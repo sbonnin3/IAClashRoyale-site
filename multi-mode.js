@@ -61,16 +61,18 @@ function modeControls(){
  $('#mode-status').hidden=multi.ready;
  const isTeam=multi.mode.teamSize===2,own=state.decks.modeOwn,ally=isTeam?state.decks.modeAlly:own;
  let allowed;try{allowed=modeCards();}catch{}
- const complete=deck=>state.rules.validate(deck).valid&&!state.rules.coverage(deck).unknown.length;
+ const scoreRules=modeScoreRules();
+ const complete=deck=>state.rules.validate(deck).valid&&!scoreRules.coverage(deck).unknown.length;
  const enemies=modeEnemies(),enemyReady=!enemies||enemies.every(complete),base=multi.ready&&!state.busy&&enemyReady;
  const candidates=multi.mode.strategy!=='draft'||allowed?.length>=8;
  const n=count(ally),ownReady=multi.action==='counter'||!isTeam||complete(own);
+ const partial=state.rules.validate(ally,false),unknown=scoreRules.coverage(ally).unknown.length;
  $('#mode-generate').disabled=!base||!isTeam||!ownReady||!candidates;
- $('#mode-complete').disabled=!base||!ownReady||n>7||!candidates;
+ $('#mode-complete').disabled=!base||!ownReady||n>7||!partial.valid||!!unknown||!candidates;
  $('#mode-improve').disabled=!base||!ownReady||!complete(ally)||!candidates;
  $('#mode-predict').disabled=!base||!ownReady||!complete(ally)||!enemies;
  $('#mode-counter').disabled=!base||!enemies||!candidates;
- $('#mode-war').disabled=!multi.ready||state.busy||multi.mode.id!=='classic-1v1'||$('#war-keep-cards').checked&&(!state.rules.validate(own,false).valid||state.rules.coverage(own).unknown.length>0);
+ $('#mode-war').disabled=!multi.ready||state.busy||multi.mode.id!=='classic-1v1'||$('#war-keep-cards').checked&&(!state.rules.validate(own,false).valid||scoreRules.coverage(own).unknown.length>0);
  $('#mode-select').disabled=state.busy;
  $('#research-select').disabled=state.busy;
  $('#mode-use-enemies').disabled=state.busy;
@@ -80,13 +82,22 @@ function modeControls(){
  $('#multi-example').disabled=state.busy||!state.rules;
  const button=$(`#mode-${multi.action}`);$('#run-research').disabled=button.disabled;
  $('#run-research').textContent=state.busy?'Recherche en cours…':multi.action==='complete'&&n===0?(isTeam?'Générer un deck allié':'Générer mon deck'):researchActions()[multi.action];
- const partial=state.rules.validate(ally,false),unknown=state.rules.coverage(ally).unknown.length;
- $('#mode-action-hint').textContent=state.busy?'Recherche en cours…':!multi.ready?'Un modèle validé est nécessaire pour ce mode.':multi.action==='war'?$('#mode-war').disabled?'Les cartes à conserver sont incompatibles avec le modèle.':`${$('#war-keep-cards').checked?count(own):0} carte(s) conservée(s) · 4 decks et 32 cartes différentes.`:!enemyReady?'Ajoute huit cartes dans chaque deck adverse.':!ownReady?'Ajoute huit cartes dans ton deck de départ.':!candidates&&multi.action!=='predict'?'Indique au moins huit cartes disponibles dans ce tirage.':multi.action==='complete'?(n===0?'Deck vide : l’IA crée une composition complète.':n===8?'Retire une carte pour rechercher une nouvelle composition.':!partial.valid?partial.reason:unknown?'Une carte choisie est absente de ce modèle.':`${n} carte(s) conservée(s) · ${8-n} place(s) à compléter.`):['predict','improve'].includes(multi.action)&&!complete(ally)?'Ajoute huit cartes dans chaque deck de ton équipe.':'Prêt à lancer la recherche.';
+ const scoredInputs=multi.action==='war'?($('#war-keep-cards').checked?[own]:[]):[...(multi.action==='counter'?[]:multi.action==='generate'?[own]:isTeam?[own,ally]:[ally]),...(enemies||[])];
+ const missing=[...new Set(scoredInputs.flatMap(deck=>scoreRules.coverage(deck).unknown))];
+ $('#mode-action-hint').textContent=state.busy?'Recherche en cours…':!multi.ready?'Un modèle validé est nécessaire pour ce mode.':missing.length?`Deck jouable, sans score validé pour : ${missing.join(', ')}.`:multi.action==='war'?$('#mode-war').disabled?'Les cartes à conserver sont incompatibles avec le modèle.':`${$('#war-keep-cards').checked?count(own):0} carte(s) conservée(s) · 4 decks et 32 cartes différentes.`:!enemyReady?'Ajoute huit cartes dans chaque deck adverse.':!ownReady?'Ajoute huit cartes dans ton deck de départ.':!candidates&&multi.action!=='predict'?'Indique au moins huit cartes disponibles dans ce tirage.':multi.action==='complete'?(n===0?'Deck vide : l’IA crée une composition complète.':n===8?'Retire une carte pour rechercher une nouvelle composition.':!partial.valid?partial.reason:unknown?'Une carte choisie est absente de ce modèle.':`${n} carte(s) conservée(s) · ${8-n} place(s) à compléter.`):['predict','improve'].includes(multi.action)&&!complete(ally)?'Ajoute huit cartes dans chaque deck de ton équipe.':'Prêt à lancer la recherche.';
  resultControls();
 }
 function modeSend(type,payload){return new Promise((resolve,reject)=>{const id=++multi.nextId;multi.pending.set(id,{resolve,reject});multi.worker.postMessage({id,type,catalogue:state.catalogue,...payload});});}
+function modeScoreRules(){
+ const model=multi.scoringModel;
+ if(!multi.scoreRules||multi.scoreCatalogue!==state.catalogue){
+  multi.scoreCatalogue=state.catalogue;
+  multi.scoreRules=ClashDeckRules.createRules(state.catalogue,model?.cards||[],{supportedDeckKeys:model?.supportedDeckKeys||[]});
+ }
+ return multi.scoreRules;
+}
 function modeLoad(){
- multi.ready=false;multi.worker?.terminate();multi.pending.forEach(call=>call.reject(new Error('Mode changé.')));multi.pending.clear();
+ multi.ready=false;multi.scoringModel=null;multi.scoreRules=null;multi.worker?.terminate();multi.pending.forEach(call=>call.reject(new Error('Mode changé.')));multi.pending.clear();
  const identity=multi.mode.id,info=multi.index.models[identity];if(info?.status!=='ready'){modeControls();return;}
  multi.worker=new Worker(`mode-worker.js?version=${encodeURIComponent(info.modelVersion)}&check=${Math.floor(Date.now()/60000)}`);multi.worker.onmessage=event=>{
   const message=event.data;if(message.type==='progress'){$('#mode-action-hint').textContent=`Recherche : ${message.step} / ${message.total||8}`;return;}
@@ -97,6 +108,8 @@ function modeLoad(){
  modeSend('load',{mode:multi.mode,modelPath:info.modelPath,metaPath:info.metaPath,modelVersion:info.modelVersion}).then(message=>{
   if(multi.mode.id!==identity)return;
   if(message.modelVersion!==info.modelVersion)throw new Error('Le modèle a changé : actualise les modes.');
+  multi.scoringModel={cards:Array.isArray(message.cards)?message.cards:[],supportedDeckKeys:Array.isArray(message.supportedDeckKeys)?message.supportedDeckKeys:[]};
+  multi.scoreRules=null;
   multi.ready=true;modeControls();
  }).catch(error=>{if(multi.mode.id===identity){$('#mode-status').textContent=error.message;modeControls();}});
 }

@@ -16,34 +16,34 @@
     ]
   },
   "deck_input_contract": "slot-activation-v1",
-  "trained_at": "2026-10-08T01:04:20.230270+00:00",
+  "trained_at": "2026-12-11T03:02:21.348783+00:00",
   "source": "API officielle Clash Royale",
-  "source_battles": 136184,
+  "source_battles": 55135,
   "excluded": {
-    "niveaux_desequilibres": 115365,
-    "mode_special": 106759,
-    "deck_ou_activation_incompatible": 9
+    "mode_special": 40349,
+    "niveaux_desequilibres": 25256,
+    "deck_ou_activation_incompatible": 5
   },
-  "meta_since": "20261007T000000.000Z",
-  "feature_count": 738,
+  "meta_since": "20261209T000000.000Z",
+  "feature_count": 744,
   "split": {
     "train": {
-      "battles": 95327,
-      "from": "20261007T000001.000Z",
-      "to": "20261007T153921.000Z",
-      "ids_sha256": "fba0c97e9d26a4e4190a2693dcbd8fbaefee48e217ec2f4d4990c5ad1896c2bb"
+      "battles": 38594,
+      "from": "20261209T000002.916Z",
+      "to": "20261210T174205.898Z",
+      "ids_sha256": "202ab783b01bd2a2b11d3f0c051060de915b6358ad77b3fe6948b1fa3cc55723"
     },
     "validation": {
-      "battles": 20429,
-      "from": "20261007T153922.000Z",
-      "to": "20261007T180911.000Z",
-      "ids_sha256": "f25ec7dc4e754cbde5ab387877974227347ca06d6970ada956f391a41b669eb9"
+      "battles": 8270,
+      "from": "20261210T174209.964Z",
+      "to": "20261210T213518.239Z",
+      "ids_sha256": "6554ee49ee96cdab4d32d819aba3a85e0c5b0de5675016c2ca4cb933750b5bd9"
     },
     "test": {
-      "battles": 25327,
-      "from": "20261007T180912.000Z",
-      "to": "20261008T010805.000Z",
-      "ids_sha256": "de4da14482e67ee211680db594b3005c42334cf3ae002dc7e01239892a9e8aab"
+      "battles": 8271,
+      "from": "20261210T213518.435Z",
+      "to": "20261211T023630.950Z",
+      "ids_sha256": "f99a681586eebaaec4e0e1c274c52ae15e5550f3965283b8d79f322d7f097270"
     }
   },
   "candidates": [
@@ -53,23 +53,24 @@
       "learning_rate": 0.04,
       "min_child_weight": 20,
       "reg_lambda": 5,
-      "trees": 400,
+      "trees": 398,
       "validation": {
-        "accuracy": 0.6464339908952959,
-        "log_loss": 0.6209003371609364,
-        "brier": 0.2160881639417706,
-        "auc": 0.7107382276005709,
+        "accuracy": 0.5841596130592503,
+        "log_loss": 0.6672046032700142,
+        "brier": 0.23743006628252483,
+        "auc": 0.6254201605722232,
         "confusion": [
           [
-            13189,
-            7240
+            4828,
+            3442
           ],
           [
-            7206,
-            13223
+            3436,
+            4834
           ]
         ]
-      }
+      },
+      "training_set": "recent"
     },
     {
       "max_depth": 5,
@@ -77,23 +78,24 @@
       "learning_rate": 0.03,
       "min_child_weight": 20,
       "reg_lambda": 5,
-      "trees": 1396,
+      "trees": 1378,
       "validation": {
-        "accuracy": 0.6497870674041804,
-        "log_loss": 0.6180987149804519,
-        "brier": 0.21487917831734932,
-        "auc": 0.7142782350161794,
+        "accuracy": 0.5917775090689238,
+        "log_loss": 0.6661441989545951,
+        "brier": 0.2369546454811727,
+        "auc": 0.6275395984086067,
         "confusion": [
           [
-            13268,
-            7161
+            4891,
+            3379
           ],
           [
-            7148,
-            13281
+            3373,
+            4897
           ]
         ]
-      }
+      },
+      "training_set": "recent"
     },
     {
       "max_depth": 7,
@@ -101,23 +103,24 @@
       "learning_rate": 0.03,
       "min_child_weight": 20,
       "reg_lambda": 10,
-      "trees": 1200,
+      "trees": 1187,
       "validation": {
-        "accuracy": 0.6537520191884086,
-        "log_loss": 0.6144771343878566,
-        "brier": 0.21330086531674078,
-        "auc": 0.7191537496997591,
+        "accuracy": 0.5918984280532044,
+        "log_loss": 0.6638752276383002,
+        "brier": 0.23588136821209912,
+        "auc": 0.6331313557401426,
         "confusion": [
           [
-            13338,
-            7091
+            4892,
+            3378
           ],
           [
-            7056,
-            13373
+            3372,
+            4898
           ]
         ]
-      }
+      },
+      "training_set": "recent"
     },
     {
       "max_depth": 9,
@@ -125,444 +128,1914 @@
       "learning_rate": 0.03,
       "min_child_weight": 40,
       "reg_lambda": 15,
-      "trees": 899,
+      "trees": 897,
       "validation": {
-        "accuracy": 0.6539722942875325,
-        "log_loss": 0.6150973071734281,
-        "brier": 0.213570740532049,
-        "auc": 0.718287635739838,
+        "accuracy": 0.5858524788391778,
+        "log_loss": 0.6661830477847245,
+        "brier": 0.23699866003707012,
+        "auc": 0.6271446305098922,
         "confusion": [
           [
-            13342,
-            7087
+            4843,
+            3427
           ],
           [
-            7051,
-            13378
+            3423,
+            4847
           ]
         ]
-      }
+      },
+      "training_set": "recent"
+    },
+    {
+      "max_depth": 7,
+      "n_estimators": 400,
+      "learning_rate": 0.04,
+      "min_child_weight": 20,
+      "reg_lambda": 5,
+      "trees": 400,
+      "validation": {
+        "accuracy": 0.5844014510278114,
+        "log_loss": 0.6674208950299023,
+        "brier": 0.23754382435431168,
+        "auc": 0.6241316203874963,
+        "confusion": [
+          [
+            4832,
+            3438
+          ],
+          [
+            3436,
+            4834
+          ]
+        ]
+      },
+      "training_set": "recent_plus_weighted_history"
+    },
+    {
+      "max_depth": 5,
+      "n_estimators": 1400,
+      "learning_rate": 0.03,
+      "min_child_weight": 20,
+      "reg_lambda": 5,
+      "trees": 1398,
+      "validation": {
+        "accuracy": 0.5876662636033857,
+        "log_loss": 0.6659972556153613,
+        "brier": 0.23689139403163706,
+        "auc": 0.6273076225748578,
+        "confusion": [
+          [
+            4858,
+            3412
+          ],
+          [
+            3408,
+            4862
+          ]
+        ]
+      },
+      "training_set": "recent_plus_weighted_history"
+    },
+    {
+      "max_depth": 7,
+      "n_estimators": 1200,
+      "learning_rate": 0.03,
+      "min_child_weight": 20,
+      "reg_lambda": 10,
+      "trees": 1196,
+      "validation": {
+        "accuracy": 0.590447400241838,
+        "log_loss": 0.6644190320685879,
+        "brier": 0.23619669659950282,
+        "auc": 0.6304262065214372,
+        "confusion": [
+          [
+            4880,
+            3390
+          ],
+          [
+            3384,
+            4886
+          ]
+        ]
+      },
+      "training_set": "recent_plus_weighted_history"
+    },
+    {
+      "max_depth": 9,
+      "n_estimators": 900,
+      "learning_rate": 0.03,
+      "min_child_weight": 40,
+      "reg_lambda": 15,
+      "trees": 887,
+      "validation": {
+        "accuracy": 0.5873035066505441,
+        "log_loss": 0.6657590419019098,
+        "brier": 0.23683652670418726,
+        "auc": 0.6268720729783355,
+        "confusion": [
+          [
+            4854,
+            3416
+          ],
+          [
+            3410,
+            4860
+          ]
+        ]
+      },
+      "training_set": "recent_plus_weighted_history"
     }
   ],
-  "calibration_scale": 1.088128709939551,
+  "calibration_scale": 0.9266555032899071,
+  "training_only_prior": {
+    "battles": 25202,
+    "weight": 0.2,
+    "selected": false,
+    "from": "20261010T000258.000Z",
+    "to": "20261021T064410.000Z",
+    "validation_losses": {
+      "recent": 0.6638752276383002,
+      "mixed": 0.6644190320685879
+    }
+  },
   "test": {
-    "accuracy": 0.6352904015477554,
-    "log_loss": 0.6310954168096423,
-    "brier": 0.22080675970824762,
-    "auc": 0.6934336397198696,
+    "accuracy": 0.5970862048119937,
+    "log_loss": 0.6596362304761509,
+    "brier": 0.23389483544119133,
+    "auc": 0.6422475006044852,
     "confusion": [
       [
-        16093,
-        9234
+        4938,
+        3333
       ],
       [
-        9240,
-        16087
+        3332,
+        4939
       ]
     ]
   },
   "reliability": {
-    "ece": 0.005912972834138793,
+    "ece": 0.005136808910835116,
     "bins": [
       {
         "from": 0.0,
         "to": 0.1,
-        "predictions": 160,
-        "predicted": 0.07925176620483398,
-        "observed": 0.125
+        "predictions": 2,
+        "predicted": 0.09558314085006714,
+        "observed": 0.0
       },
       {
         "from": 0.1,
         "to": 0.2,
-        "predictions": 2414,
-        "predicted": 0.16167299449443817,
-        "observed": 0.15451532725766362
+        "predictions": 89,
+        "predicted": 0.17690038681030273,
+        "observed": 0.11235955056179775
       },
       {
         "from": 0.2,
         "to": 0.30000000000000004,
-        "predictions": 4449,
-        "predicted": 0.252261757850647,
-        "observed": 0.2533153517644414
+        "predictions": 775,
+        "predicted": 0.2586562931537628,
+        "observed": 0.24387096774193548
       },
       {
         "from": 0.30000000000000004,
         "to": 0.4,
-        "predictions": 7066,
-        "predicted": 0.3546830117702484,
-        "observed": 0.3703651287857345
+        "predictions": 2492,
+        "predicted": 0.3573645055294037,
+        "observed": 0.35553772070626005
       },
       {
         "from": 0.4,
         "to": 0.5,
-        "predictions": 11244,
-        "predicted": 0.45298272371292114,
-        "observed": 0.45384204909284953
+        "predictions": 4912,
+        "predicted": 0.45326948165893555,
+        "observed": 0.4574511400651466
       },
       {
         "from": 0.5,
         "to": 0.6,
-        "predictions": 11232,
-        "predicted": 0.5470675230026245,
-        "observed": 0.5462072649572649
+        "predictions": 4914,
+        "predicted": 0.5467115044593811,
+        "observed": 0.5425315425315426
       },
       {
         "from": 0.6000000000000001,
         "to": 0.7000000000000001,
-        "predictions": 7066,
-        "predicted": 0.6453169584274292,
-        "observed": 0.6296348712142655
+        "predictions": 2492,
+        "predicted": 0.6426355242729187,
+        "observed": 0.64446227929374
       },
       {
         "from": 0.7000000000000001,
         "to": 0.8,
-        "predictions": 4449,
-        "predicted": 0.747738242149353,
-        "observed": 0.7466846482355586
+        "predictions": 775,
+        "predicted": 0.7413437366485596,
+        "observed": 0.7561290322580645
       },
       {
         "from": 0.8,
         "to": 0.9,
-        "predictions": 2414,
-        "predicted": 0.8383269906044006,
-        "observed": 0.8454846727423364
+        "predictions": 89,
+        "predicted": 0.8230996131896973,
+        "observed": 0.8876404494382022
       },
       {
         "from": 0.9,
         "to": 1.0,
-        "predictions": 160,
-        "predicted": 0.9207483530044556,
-        "observed": 0.875
+        "predictions": 2,
+        "predicted": 0.9044168591499329,
+        "observed": 1.0
       }
     ],
     "confidence": [
       {
         "threshold": 0.5,
-        "battles": 25327,
-        "accuracy": 0.6352904015477554
+        "battles": 8271,
+        "accuracy": 0.5970862048119937
       },
       {
         "threshold": 0.6,
-        "battles": 14089,
-        "accuracy": 0.7063666690325786
+        "battles": 3358,
+        "accuracy": 0.6768910065515188
       },
       {
         "threshold": 0.7,
-        "battles": 7023,
-        "accuracy": 0.7835682756656699
+        "battles": 866,
+        "accuracy": 0.7702078521939953
       },
       {
         "threshold": 0.8,
-        "battles": 2574,
-        "accuracy": 0.8473193473193473
+        "battles": 91,
+        "accuracy": 0.8901098901098901
       },
       {
         "threshold": 0.9,
-        "battles": 160,
-        "accuracy": 0.875
+        "battles": 2,
+        "accuracy": 1.0
       }
     ]
   },
   "baseline_random_log_loss": 0.6931471805599453,
   "card_counts": {
-    "Elite Barbarians": 22767,
-    "Golden Knight": 23108,
-    "Bats": 32407,
-    "Bomber": 11576,
-    "Cannon": 30123,
-    "Skeleton Barrel": 21565,
-    "Inferno Dragon": 18624,
-    "Mega Knight": 57781,
-    "Skeleton Army": 47184,
-    "Mini P.E.K.K.A": 50971,
-    "Wizard": 47295,
-    "Clone": 8014,
-    "Elixir Golem": 14117,
-    "Princess": 25628,
-    "Witch": 69767,
-    "Electro Giant": 16808,
-    "Dark Prince": 14933,
-    "Archers": 15841,
-    "Phoenix": 3552,
-    "Lightning": 17068,
-    "Tornado": 17656,
-    "Barbarian Barrel": 25481,
-    "Giant Snowball": 13127,
-    "Goblin Drill": 4308,
-    "Minions": 19411,
-    "Firecracker": 51285,
-    "Royal Ghost": 14882,
-    "Wall Breakers": 13289,
-    "Royal Recruits": 9377,
-    "Goblin Cage": 9693,
-    "Flying Machine": 6684,
-    "Royal Hogs": 18464,
-    "Fireball": 49587,
-    "Electro Spirit": 20714,
-    "Zappies": 6867,
-    "Bowler": 14199,
-    "Arrows": 64475,
-    "Giant": 7809,
-    "Graveyard": 6794,
-    "Guards": 14703,
-    "Knight": 43404,
-    "Valkyrie": 67717,
-    "The Log": 58622,
-    "Skeletons": 36049,
-    "Inferno Tower": 17911,
-    "Hog Rider": 52560,
-    "Electro Dragon": 10871,
-    "Monk": 5571,
-    "Mirror": 15481,
-    "Rage": 16761,
-    "Minion Horde": 16223,
-    "Prince": 17060,
-    "Goblin Gang": 30212,
-    "Zap": 37117,
-    "Balloon": 19480,
-    "Goblin Barrel": 44001,
-    "Dart Goblin": 39889,
-    "Ronin": 19337,
-    "Ice Spirit": 26481,
-    "Battle Ram": 13328,
-    "Electro Wizard": 35594,
-    "P.E.K.K.A": 19685,
-    "Poison": 15441,
-    "Bandit": 13500,
-    "Spirit Empress": 3982,
-    "Goblin Hut": 6335,
-    "Mortar": 8062,
-    "Ice Wizard": 14932,
-    "Musketeer": 25186,
-    "Minion Giant": 4938,
-    "Tesla": 33307,
-    "Berserker": 10471,
-    "Furnace": 15329,
-    "Royal Delivery": 10401,
-    "Bomb Tower": 6822,
-    "Miner": 12463,
-    "Ice Golem": 11233,
-    "Archer Queen": 7074,
-    "Earthquake": 7862,
-    "Freeze": 14171,
-    "Magic Archer": 15171,
-    "Mighty Miner": 8463,
-    "Goblins": 8690,
-    "Rocket": 15012,
-    "Royal Giant": 9987,
-    "Goblinstein": 6958,
-    "Fisherman": 4936,
-    "Lumberjack": 18126,
-    "Spear Goblins": 7798,
-    "Suspicious Bush": 4720,
-    "Fire Spirit": 8497,
-    "Skeleton King": 8662,
-    "Giant Skeleton": 12706,
-    "Baby Dragon": 23431,
-    "Tombstone": 14267,
-    "Executioner": 19492,
-    "Goblin Demolisher": 3710,
-    "Goblin Curse": 8442,
-    "Golem": 8958,
-    "Night Witch": 7395,
-    "Barbarians": 14786,
-    "Mega Minion": 9658,
-    "Lava Hound": 3507,
-    "Skeleton Dragons": 6909,
-    "Boss Bandit": 13021,
-    "Sparky": 13245,
-    "Cannon Cart": 6115,
-    "Rascals": 6711,
-    "X-Bow": 4095,
-    "Three Musketeers": 5527,
-    "Little Prince": 5210,
-    "Battle Healer": 6035,
-    "Hunter": 7589,
-    "Rune Giant": 2476,
-    "Mother Witch": 11197,
-    "Vines": 10172,
-    "Goblin Machine": 1408,
-    "Ram Rider": 10523,
-    "Void": 4166,
-    "Elixir Collector": 6836,
-    "Heal Spirit": 5182,
-    "Goblin Giant": 4296,
-    "Barbarian Hut": 2062
+    "Hunter": 2354,
+    "Knight": 18707,
+    "Witch": 24235,
+    "Mega Knight": 21805,
+    "Fireball": 20785,
+    "Mini P.E.K.K.A": 17904,
+    "Skeleton Barrel": 10374,
+    "Bats": 13132,
+    "Goblin Barrel": 17537,
+    "Golden Knight": 5647,
+    "Firecracker": 18956,
+    "Skeleton Army": 16106,
+    "Arrows": 29196,
+    "Bandit": 7312,
+    "Ice Wizard": 6051,
+    "Zap": 17768,
+    "Goblin Gang": 13385,
+    "Inferno Tower": 6704,
+    "Wizard": 16007,
+    "Hog Rider": 20947,
+    "Valkyrie": 26883,
+    "Princess": 10191,
+    "Royal Hogs": 9692,
+    "Ice Golem": 4055,
+    "Royal Ghost": 6170,
+    "Three Musketeers": 1785,
+    "Skeletons": 19885,
+    "Barbarian Barrel": 16378,
+    "Baby Dragon": 8374,
+    "Musketeer": 9754,
+    "P.E.K.K.A": 6959,
+    "Zappies": 3565,
+    "The Log": 27058,
+    "Magic Archer": 4223,
+    "Cannon": 15001,
+    "Dart Goblin": 15025,
+    "Lumberjack": 9288,
+    "Skeleton Dragons": 1843,
+    "Rage": 6236,
+    "Balloon": 7052,
+    "Tesla": 12569,
+    "Elite Barbarians": 7948,
+    "Lightning": 8095,
+    "Ram Rider": 5066,
+    "Inferno Dragon": 6126,
+    "Executioner": 6440,
+    "Freeze": 4479,
+    "Tornado": 7193,
+    "Bowler": 6738,
+    "Graveyard": 3164,
+    "Archers": 6439,
+    "Minions": 7015,
+    "Dark Prince": 5639,
+    "Battle Ram": 6271,
+    "Giant Skeleton": 5901,
+    "Fire Spirit": 3309,
+    "Bomber": 3728,
+    "Poison": 6423,
+    "Sparky": 4590,
+    "Electro Wizard": 12512,
+    "Giant": 5083,
+    "Guards": 5306,
+    "Barbarian King": 4773,
+    "Mirror": 8344,
+    "Elixir Golem": 5317,
+    "Barbarians": 4376,
+    "Elixir Collector": 2573,
+    "Furnace": 7704,
+    "Boss Bandit": 3615,
+    "Goblin Curse": 2332,
+    "Giant Snowball": 5430,
+    "Flying Machine": 2944,
+    "Royal Recruits": 3622,
+    "Electro Dragon": 3677,
+    "Golem": 3801,
+    "Prince": 6026,
+    "Minion Horde": 5489,
+    "Archer Queen": 11643,
+    "Earthquake": 5513,
+    "Ice Spirit": 13570,
+    "Royal Delivery": 5268,
+    "Mega Minion": 3467,
+    "Battle Healer": 1741,
+    "Electro Spirit": 8108,
+    "X-Bow": 2050,
+    "Royal Giant": 3170,
+    "Rocket": 5811,
+    "Spear Goblins": 2291,
+    "Bomb Tower": 2020,
+    "Suspicious Bush": 1647,
+    "Heal Spirit": 2979,
+    "Mother Witch": 4724,
+    "Skeleton King": 2841,
+    "Goblins": 2881,
+    "Spirit Empress": 1131,
+    "Wall Breakers": 5941,
+    "Electro Giant": 3726,
+    "Monk": 1629,
+    "Clone": 2430,
+    "Miner": 4101,
+    "Night Witch": 3181,
+    "Ronin": 8135,
+    "Berserker": 3230,
+    "Rascals": 3232,
+    "Little Prince": 1410,
+    "Fisherman": 1825,
+    "Mighty Miner": 2721,
+    "Mortar": 3682,
+    "Minion Giant": 1331,
+    "Tombstone": 4813,
+    "Goblin Cage": 3513,
+    "Goblin Hut": 3501,
+    "Goblin Drill": 2122,
+    "Phoenix": 1684,
+    "Goblin Giant": 1309,
+    "Goblin Machine": 321,
+    "Goblin Demolisher": 1278,
+    "Rune Giant": 444,
+    "Lava Hound": 1121,
+    "Cannon Cart": 2763,
+    "Vines": 3817,
+    "Void": 2214,
+    "Goblinstein": 886,
+    "Barbarian Hut": 559
   },
   "form_counts": {
-    "Elite Barbarians::evolution": 11152,
-    "Mini P.E.K.K.A::hero": 27982,
-    "Electro Giant::evolution": 2361,
-    "Dark Prince::hero": 7180,
-    "Archers::evolution": 9148,
-    "Giant Snowball::evolution": 6295,
-    "Skeleton Army::evolution": 13218,
-    "Royal Recruits::evolution": 5445,
-    "Barbarian Barrel::hero": 4823,
-    "Goblin Cage::evolution": 5401,
-    "Witch::evolution": 47501,
-    "Bowler::hero": 8852,
-    "Firecracker::evolution": 27238,
-    "Knight::hero": 24400,
-    "Valkyrie::evolution": 25956,
-    "Electro Dragon::evolution": 8597,
-    "Minion Horde::evolution": 6135,
-    "Wizard::evolution": 12211,
-    "Zap::evolution": 5986,
-    "Goblin Barrel::evolution": 10754,
-    "Dart Goblin::evolution": 10502,
-    "Battle Ram::evolution": 8239,
-    "Mortar::evolution": 6307,
-    "Ice Wizard::hero": 5418,
-    "Musketeer::evolution": 8151,
-    "Valkyrie::hero": 21582,
-    "Berserker::hero": 4741,
-    "Furnace::evolution": 9753,
-    "Balloon::hero": 11178,
-    "Skeletons::evolution": 7210,
-    "Royal Hogs::evolution": 10254,
-    "Cannon::evolution": 10220,
-    "P.E.K.K.A::evolution": 10412,
-    "Wizard::hero": 23271,
-    "Tesla::evolution": 13868,
-    "Skeleton Barrel::evolution": 12845,
-    "Royal Giant::evolution": 7490,
-    "Princess::evolution": 7288,
-    "Lumberjack::evolution": 9785,
-    "Mega Knight::evolution": 42166,
-    "Musketeer::hero": 8691,
-    "Inferno Dragon::evolution": 8143,
-    "Executioner::evolution": 12146,
-    "Knight::evolution": 4911,
-    "Baby Dragon::evolution": 8830,
-    "Giant::hero": 3492,
-    "Bats::evolution": 6489,
-    "Barbarians::evolution": 5898,
-    "Mega Minion::hero": 5631,
-    "Royal Ghost::evolution": 8182,
-    "Goblin Drill::evolution": 1509,
-    "Magic Archer::hero": 9881,
-    "Tombstone::hero": 5145,
-    "Hunter::evolution": 4076,
-    "Wall Breakers::evolution": 4779,
-    "Ice Golem::hero": 5222,
-    "Goblin Giant::evolution": 3240,
-    "Goblins::hero": 4719,
-    "Bomber::evolution": 3376,
-    "Electro Wizard::hero": 5395,
-    "Ice Spirit::evolution": 1416
+    "Hunter::evolution": 1149,
+    "Knight::hero": 9809,
+    "Witch::evolution": 18205,
+    "Goblin Barrel::evolution": 5456,
+    "Mini P.E.K.K.A::hero": 9808,
+    "Knight::evolution": 2383,
+    "Royal Hogs::evolution": 7000,
+    "Ice Golem::hero": 1691,
+    "Royal Ghost::evolution": 3112,
+    "Baby Dragon::evolution": 3876,
+    "Musketeer::hero": 3372,
+    "P.E.K.K.A::evolution": 3757,
+    "Dart Goblin::evolution": 3669,
+    "Lumberjack::evolution": 5934,
+    "Wizard::hero": 7538,
+    "Valkyrie::evolution": 7818,
+    "Mega Knight::evolution": 16539,
+    "Elite Barbarians::evolution": 4132,
+    "Inferno Dragon::evolution": 2801,
+    "Executioner::evolution": 3995,
+    "Archers::evolution": 3263,
+    "Firecracker::evolution": 10648,
+    "Tesla::evolution": 5663,
+    "Skeleton Army::evolution": 4773,
+    "Magic Archer::hero": 2427,
+    "Battle Ram::evolution": 4533,
+    "Valkyrie::hero": 13708,
+    "Giant::evolution": 2307,
+    "Barbarians::evolution": 1863,
+    "Giant::hero": 1440,
+    "Barbarian Barrel::hero": 2234,
+    "Electro Wizard::hero": 5337,
+    "Giant Snowball::evolution": 2662,
+    "Skeleton Barrel::evolution": 6590,
+    "Royal Recruits::evolution": 2313,
+    "Ice Wizard::hero": 3743,
+    "Electro Dragon::evolution": 3103,
+    "Furnace::evolution": 4363,
+    "Cannon::evolution": 4558,
+    "Archer Queen::evolution": 6427,
+    "Mega Minion::hero": 2346,
+    "Wizard::evolution": 5092,
+    "Bowler::hero": 4555,
+    "Goblins::hero": 1418,
+    "Royal Giant::evolution": 2404,
+    "Skeletons::evolution": 3107,
+    "Musketeer::evolution": 3807,
+    "Balloon::hero": 4183,
+    "Dark Prince::hero": 2855,
+    "Princess::evolution": 3027,
+    "Mortar::evolution": 2979,
+    "Tombstone::hero": 2008,
+    "Bats::evolution": 2683,
+    "Mirror::evolution": 3880,
+    "Goblin Drill::evolution": 1302,
+    "Ice Spirit::evolution": 543,
+    "Minion Horde::evolution": 2286,
+    "Berserker::hero": 1446,
+    "Goblin Giant::evolution": 1038,
+    "Zap::evolution": 2519,
+    "Goblin Cage::evolution": 1932,
+    "Wall Breakers::evolution": 2660,
+    "Electro Giant::evolution": 1927,
+    "Bomber::evolution": 992
   },
+  "deck_key_coverage": {
+    "Knight": {
+      "train": 4161,
+      "validation": 1105,
+      "test": 1028,
+      "learned_split": true
+    },
+    "Archers": {
+      "train": 2251,
+      "validation": 467,
+      "test": 407,
+      "learned_split": true
+    },
+    "Goblins": {
+      "train": 1034,
+      "validation": 184,
+      "test": 237,
+      "learned_split": true
+    },
+    "Giant": {
+      "train": 941,
+      "validation": 174,
+      "test": 216,
+      "learned_split": true
+    },
+    "P.E.K.K.A": {
+      "train": 2241,
+      "validation": 451,
+      "test": 472,
+      "learned_split": true
+    },
+    "Minions": {
+      "train": 4824,
+      "validation": 1039,
+      "test": 910,
+      "learned_split": true
+    },
+    "Balloon": {
+      "train": 1991,
+      "validation": 435,
+      "test": 408,
+      "learned_split": true
+    },
+    "Witch": {
+      "train": 4090,
+      "validation": 825,
+      "test": 869,
+      "learned_split": true
+    },
+    "Barbarians": {
+      "train": 1697,
+      "validation": 371,
+      "test": 402,
+      "learned_split": true
+    },
+    "Golem": {
+      "train": 2628,
+      "validation": 527,
+      "test": 567,
+      "learned_split": true
+    },
+    "Skeletons": {
+      "train": 10135,
+      "validation": 2521,
+      "test": 2615,
+      "learned_split": true
+    },
+    "Valkyrie": {
+      "train": 3672,
+      "validation": 771,
+      "test": 736,
+      "learned_split": true
+    },
+    "Skeleton Army": {
+      "train": 7698,
+      "validation": 1494,
+      "test": 1481,
+      "learned_split": true
+    },
+    "Bomber": {
+      "train": 1849,
+      "validation": 424,
+      "test": 416,
+      "learned_split": true
+    },
+    "Musketeer": {
+      "train": 1798,
+      "validation": 342,
+      "test": 390,
+      "learned_split": true
+    },
+    "Baby Dragon": {
+      "train": 3134,
+      "validation": 651,
+      "test": 611,
+      "learned_split": true
+    },
+    "Prince": {
+      "train": 4129,
+      "validation": 882,
+      "test": 844,
+      "learned_split": true
+    },
+    "Wizard": {
+      "train": 2263,
+      "validation": 506,
+      "test": 531,
+      "learned_split": true
+    },
+    "Mini P.E.K.K.A": {
+      "train": 5435,
+      "validation": 1178,
+      "test": 1131,
+      "learned_split": true
+    },
+    "Spear Goblins": {
+      "train": 1636,
+      "validation": 327,
+      "test": 300,
+      "learned_split": true
+    },
+    "Giant Skeleton": {
+      "train": 3921,
+      "validation": 922,
+      "test": 902,
+      "learned_split": true
+    },
+    "Hog Rider": {
+      "train": 13554,
+      "validation": 2660,
+      "test": 2720,
+      "learned_split": true
+    },
+    "Minion Horde": {
+      "train": 2242,
+      "validation": 422,
+      "test": 477,
+      "learned_split": true
+    },
+    "Ice Wizard": {
+      "train": 1644,
+      "validation": 330,
+      "test": 309,
+      "learned_split": true
+    },
+    "Royal Giant": {
+      "train": 519,
+      "validation": 136,
+      "test": 107,
+      "learned_split": true
+    },
+    "Guards": {
+      "train": 3669,
+      "validation": 852,
+      "test": 675,
+      "learned_split": true
+    },
+    "Princess": {
+      "train": 5027,
+      "validation": 888,
+      "test": 995,
+      "learned_split": true
+    },
+    "Dark Prince": {
+      "train": 1915,
+      "validation": 411,
+      "test": 416,
+      "learned_split": true
+    },
+    "Three Musketeers": {
+      "train": 1283,
+      "validation": 240,
+      "test": 250,
+      "learned_split": true
+    },
+    "Lava Hound": {
+      "train": 842,
+      "validation": 137,
+      "test": 136,
+      "learned_split": true
+    },
+    "Ice Spirit": {
+      "train": 8512,
+      "validation": 1852,
+      "test": 1839,
+      "learned_split": true
+    },
+    "Fire Spirit": {
+      "train": 2259,
+      "validation": 436,
+      "test": 562,
+      "learned_split": true
+    },
+    "Miner": {
+      "train": 2805,
+      "validation": 612,
+      "test": 612,
+      "learned_split": true
+    },
+    "Sparky": {
+      "train": 3059,
+      "validation": 677,
+      "test": 744,
+      "learned_split": true
+    },
+    "Bowler": {
+      "train": 1430,
+      "validation": 398,
+      "test": 332,
+      "learned_split": true
+    },
+    "Lumberjack": {
+      "train": 2278,
+      "validation": 513,
+      "test": 516,
+      "learned_split": true
+    },
+    "Battle Ram": {
+      "train": 1152,
+      "validation": 297,
+      "test": 273,
+      "learned_split": true
+    },
+    "Inferno Dragon": {
+      "train": 2302,
+      "validation": 439,
+      "test": 525,
+      "learned_split": true
+    },
+    "Ice Golem": {
+      "train": 1654,
+      "validation": 352,
+      "test": 331,
+      "learned_split": true
+    },
+    "Mega Minion": {
+      "train": 771,
+      "validation": 177,
+      "test": 168,
+      "learned_split": true
+    },
+    "Dart Goblin": {
+      "train": 7570,
+      "validation": 1598,
+      "test": 1595,
+      "learned_split": true
+    },
+    "Goblin Gang": {
+      "train": 9021,
+      "validation": 1813,
+      "test": 1713,
+      "learned_split": true
+    },
+    "Electro Wizard": {
+      "train": 4945,
+      "validation": 1034,
+      "test": 927,
+      "learned_split": true
+    },
+    "Elite Barbarians": {
+      "train": 2730,
+      "validation": 457,
+      "test": 541,
+      "learned_split": true
+    },
+    "Hunter": {
+      "train": 813,
+      "validation": 196,
+      "test": 188,
+      "learned_split": true
+    },
+    "Executioner": {
+      "train": 1692,
+      "validation": 366,
+      "test": 357,
+      "learned_split": true
+    },
+    "Bandit": {
+      "train": 4787,
+      "validation": 1169,
+      "test": 1073,
+      "learned_split": true
+    },
+    "Royal Recruits": {
+      "train": 835,
+      "validation": 222,
+      "test": 242,
+      "learned_split": true
+    },
+    "Night Witch": {
+      "train": 2157,
+      "validation": 468,
+      "test": 490,
+      "learned_split": true
+    },
+    "Bats": {
+      "train": 6974,
+      "validation": 1505,
+      "test": 1438,
+      "learned_split": true
+    },
+    "Royal Ghost": {
+      "train": 2101,
+      "validation": 459,
+      "test": 447,
+      "learned_split": true
+    },
+    "Ram Rider": {
+      "train": 3531,
+      "validation": 748,
+      "test": 676,
+      "learned_split": true
+    },
+    "Zappies": {
+      "train": 2379,
+      "validation": 565,
+      "test": 566,
+      "learned_split": true
+    },
+    "Rascals": {
+      "train": 2191,
+      "validation": 505,
+      "test": 488,
+      "learned_split": true
+    },
+    "Cannon Cart": {
+      "train": 1923,
+      "validation": 433,
+      "test": 360,
+      "learned_split": true
+    },
+    "Mega Knight": {
+      "train": 3572,
+      "validation": 829,
+      "test": 707,
+      "learned_split": true
+    },
+    "Skeleton Barrel": {
+      "train": 2686,
+      "validation": 526,
+      "test": 516,
+      "learned_split": true
+    },
+    "Flying Machine": {
+      "train": 2018,
+      "validation": 442,
+      "test": 446,
+      "learned_split": true
+    },
+    "Wall Breakers": {
+      "train": 2312,
+      "validation": 488,
+      "test": 432,
+      "learned_split": true
+    },
+    "Royal Hogs": {
+      "train": 1876,
+      "validation": 363,
+      "test": 415,
+      "learned_split": true
+    },
+    "Goblin Giant": {
+      "train": 215,
+      "validation": 31,
+      "test": 25,
+      "learned_split": true
+    },
+    "Fisherman": {
+      "train": 1311,
+      "validation": 250,
+      "test": 252,
+      "learned_split": true
+    },
+    "Magic Archer": {
+      "train": 1257,
+      "validation": 265,
+      "test": 259,
+      "learned_split": true
+    },
+    "Electro Dragon": {
+      "train": 393,
+      "validation": 81,
+      "test": 97,
+      "learned_split": true
+    },
+    "Firecracker": {
+      "train": 5563,
+      "validation": 1210,
+      "test": 1162,
+      "learned_split": true
+    },
+    "Mighty Miner": {
+      "train": 1878,
+      "validation": 423,
+      "test": 386,
+      "learned_split": true
+    },
+    "Elixir Golem": {
+      "train": 3714,
+      "validation": 673,
+      "test": 788,
+      "learned_split": true
+    },
+    "Battle Healer": {
+      "train": 1310,
+      "validation": 225,
+      "test": 199,
+      "learned_split": true
+    },
+    "Skeleton King": {
+      "train": 1952,
+      "validation": 457,
+      "test": 394,
+      "learned_split": true
+    },
+    "Archer Queen": {
+      "train": 3469,
+      "validation": 886,
+      "test": 738,
+      "learned_split": true
+    },
+    "Golden Knight": {
+      "train": 3835,
+      "validation": 807,
+      "test": 843,
+      "learned_split": true
+    },
+    "Monk": {
+      "train": 1054,
+      "validation": 303,
+      "test": 263,
+      "learned_split": true
+    },
+    "Skeleton Dragons": {
+      "train": 1225,
+      "validation": 306,
+      "test": 294,
+      "learned_split": true
+    },
+    "Mother Witch": {
+      "train": 3222,
+      "validation": 701,
+      "test": 703,
+      "learned_split": true
+    },
+    "Electro Spirit": {
+      "train": 5028,
+      "validation": 1276,
+      "test": 1434,
+      "learned_split": true
+    },
+    "Electro Giant": {
+      "train": 1241,
+      "validation": 268,
+      "test": 276,
+      "learned_split": true
+    },
+    "Phoenix": {
+      "train": 1298,
+      "validation": 199,
+      "test": 181,
+      "learned_split": true
+    },
+    "Little Prince": {
+      "train": 933,
+      "validation": 221,
+      "test": 244,
+      "learned_split": true
+    },
+    "Goblin Demolisher": {
+      "train": 899,
+      "validation": 212,
+      "test": 165,
+      "learned_split": true
+    },
+    "Goblin Machine": {
+      "train": 231,
+      "validation": 44,
+      "test": 45,
+      "learned_split": true
+    },
+    "Suspicious Bush": {
+      "train": 1097,
+      "validation": 237,
+      "test": 301,
+      "learned_split": true
+    },
+    "Goblinstein": {
+      "train": 614,
+      "validation": 127,
+      "test": 140,
+      "learned_split": true
+    },
+    "Rune Giant": {
+      "train": 329,
+      "validation": 55,
+      "test": 60,
+      "learned_split": true
+    },
+    "Berserker": {
+      "train": 1204,
+      "validation": 237,
+      "test": 330,
+      "learned_split": true
+    },
+    "Boss Bandit": {
+      "train": 2561,
+      "validation": 494,
+      "test": 484,
+      "learned_split": true
+    },
+    "Ronin": {
+      "train": 5443,
+      "validation": 1304,
+      "test": 1093,
+      "learned_split": true
+    },
+    "Minion Giant": {
+      "train": 844,
+      "validation": 231,
+      "test": 241,
+      "learned_split": true
+    },
+    "Barbarian King": {
+      "train": 2921,
+      "validation": 877,
+      "test": 824,
+      "learned_split": true
+    },
+    "Cannon": {
+      "train": 6747,
+      "validation": 1637,
+      "test": 1557,
+      "learned_split": true
+    },
+    "Goblin Hut": {
+      "train": 2130,
+      "validation": 593,
+      "test": 687,
+      "learned_split": true
+    },
+    "Mortar": {
+      "train": 479,
+      "validation": 124,
+      "test": 97,
+      "learned_split": true
+    },
+    "Inferno Tower": {
+      "train": 4776,
+      "validation": 880,
+      "test": 855,
+      "learned_split": true
+    },
+    "Bomb Tower": {
+      "train": 1389,
+      "validation": 303,
+      "test": 309,
+      "learned_split": true
+    },
+    "Barbarian Hut": {
+      "train": 466,
+      "validation": 39,
+      "test": 53,
+      "learned_split": true
+    },
+    "Tesla": {
+      "train": 4795,
+      "validation": 937,
+      "test": 938,
+      "learned_split": true
+    },
+    "Elixir Collector": {
+      "train": 1733,
+      "validation": 376,
+      "test": 442,
+      "learned_split": true
+    },
+    "X-Bow": {
+      "train": 1395,
+      "validation": 306,
+      "test": 331,
+      "learned_split": true
+    },
+    "Tombstone": {
+      "train": 1959,
+      "validation": 361,
+      "test": 454,
+      "learned_split": true
+    },
+    "Furnace": {
+      "train": 2263,
+      "validation": 500,
+      "test": 522,
+      "learned_split": true
+    },
+    "Goblin Cage": {
+      "train": 1126,
+      "validation": 205,
+      "test": 237,
+      "learned_split": true
+    },
+    "Goblin Drill": {
+      "train": 569,
+      "validation": 108,
+      "test": 140,
+      "learned_split": true
+    },
+    "Fireball": {
+      "train": 13111,
+      "validation": 2939,
+      "test": 2800,
+      "learned_split": true
+    },
+    "Arrows": {
+      "train": 17660,
+      "validation": 3913,
+      "test": 3768,
+      "learned_split": true
+    },
+    "Rage": {
+      "train": 4343,
+      "validation": 862,
+      "test": 848,
+      "learned_split": true
+    },
+    "Rocket": {
+      "train": 4155,
+      "validation": 704,
+      "test": 784,
+      "learned_split": true
+    },
+    "Goblin Barrel": {
+      "train": 7917,
+      "validation": 1622,
+      "test": 1788,
+      "learned_split": true
+    },
+    "Freeze": {
+      "train": 3169,
+      "validation": 547,
+      "test": 681,
+      "learned_split": true
+    },
+    "Mirror": {
+      "train": 3180,
+      "validation": 552,
+      "test": 618,
+      "learned_split": true
+    },
+    "Lightning": {
+      "train": 5417,
+      "validation": 1183,
+      "test": 1136,
+      "learned_split": true
+    },
+    "Zap": {
+      "train": 9808,
+      "validation": 2216,
+      "test": 2099,
+      "learned_split": true
+    },
+    "Poison": {
+      "train": 4386,
+      "validation": 925,
+      "test": 933,
+      "learned_split": true
+    },
+    "Graveyard": {
+      "train": 2200,
+      "validation": 446,
+      "test": 464,
+      "learned_split": true
+    },
+    "The Log": {
+      "train": 16350,
+      "validation": 3577,
+      "test": 3645,
+      "learned_split": true
+    },
+    "Tornado": {
+      "train": 4935,
+      "validation": 975,
+      "test": 1013,
+      "learned_split": true
+    },
+    "Clone": {
+      "train": 1692,
+      "validation": 353,
+      "test": 353,
+      "learned_split": true
+    },
+    "Earthquake": {
+      "train": 3688,
+      "validation": 831,
+      "test": 801,
+      "learned_split": true
+    },
+    "Barbarian Barrel": {
+      "train": 8991,
+      "validation": 2026,
+      "test": 2024,
+      "learned_split": true
+    },
+    "Heal Spirit": {
+      "train": 1965,
+      "validation": 512,
+      "test": 440,
+      "learned_split": true
+    },
+    "Giant Snowball": {
+      "train": 1903,
+      "validation": 413,
+      "test": 422,
+      "learned_split": true
+    },
+    "Royal Delivery": {
+      "train": 3549,
+      "validation": 830,
+      "test": 754,
+      "learned_split": true
+    },
+    "Void": {
+      "train": 1273,
+      "validation": 400,
+      "test": 496,
+      "learned_split": true
+    },
+    "Goblin Curse": {
+      "train": 1583,
+      "validation": 366,
+      "test": 360,
+      "learned_split": true
+    },
+    "Spirit Empress": {
+      "train": 839,
+      "validation": 133,
+      "test": 150,
+      "learned_split": true
+    },
+    "Vines": {
+      "train": 2668,
+      "validation": 506,
+      "test": 568,
+      "learned_split": true
+    },
+    "Knight::evolution": {
+      "train": 1666,
+      "validation": 348,
+      "test": 347,
+      "learned_split": true
+    },
+    "Archers::evolution": {
+      "train": 2210,
+      "validation": 534,
+      "test": 464,
+      "learned_split": true
+    },
+    "Giant::evolution": {
+      "train": 1519,
+      "validation": 411,
+      "test": 372,
+      "learned_split": true
+    },
+    "P.E.K.K.A::evolution": {
+      "train": 2649,
+      "validation": 535,
+      "test": 497,
+      "learned_split": true
+    },
+    "Witch::evolution": {
+      "train": 11793,
+      "validation": 2442,
+      "test": 2363,
+      "learned_split": true
+    },
+    "Barbarians::evolution": {
+      "train": 1273,
+      "validation": 284,
+      "test": 289,
+      "learned_split": true
+    },
+    "Skeletons::evolution": {
+      "train": 2164,
+      "validation": 429,
+      "test": 473,
+      "learned_split": true
+    },
+    "Valkyrie::evolution": {
+      "train": 5496,
+      "validation": 1084,
+      "test": 957,
+      "learned_split": true
+    },
+    "Skeleton Army::evolution": {
+      "train": 3254,
+      "validation": 693,
+      "test": 717,
+      "learned_split": true
+    },
+    "Bomber::evolution": {
+      "train": 727,
+      "validation": 119,
+      "test": 139,
+      "learned_split": true
+    },
+    "Musketeer::evolution": {
+      "train": 2622,
+      "validation": 561,
+      "test": 549,
+      "learned_split": true
+    },
+    "Baby Dragon::evolution": {
+      "train": 2789,
+      "validation": 513,
+      "test": 511,
+      "learned_split": true
+    },
+    "Wizard::evolution": {
+      "train": 3549,
+      "validation": 708,
+      "test": 718,
+      "learned_split": true
+    },
+    "Minion Horde::evolution": {
+      "train": 1576,
+      "validation": 325,
+      "test": 362,
+      "learned_split": true
+    },
+    "Royal Giant::evolution": {
+      "train": 1680,
+      "validation": 345,
+      "test": 353,
+      "learned_split": true
+    },
+    "Princess::evolution": {
+      "train": 2184,
+      "validation": 405,
+      "test": 402,
+      "learned_split": true
+    },
+    "Ice Spirit::evolution": {
+      "train": 403,
+      "validation": 74,
+      "test": 65,
+      "learned_split": true
+    },
+    "Lumberjack::evolution": {
+      "train": 4106,
+      "validation": 798,
+      "test": 874,
+      "learned_split": true
+    },
+    "Battle Ram::evolution": {
+      "train": 2918,
+      "validation": 784,
+      "test": 727,
+      "learned_split": true
+    },
+    "Inferno Dragon::evolution": {
+      "train": 1930,
+      "validation": 401,
+      "test": 432,
+      "learned_split": true
+    },
+    "Dart Goblin::evolution": {
+      "train": 2616,
+      "validation": 484,
+      "test": 517,
+      "learned_split": true
+    },
+    "Elite Barbarians::evolution": {
+      "train": 2870,
+      "validation": 606,
+      "test": 584,
+      "learned_split": true
+    },
+    "Hunter::evolution": {
+      "train": 774,
+      "validation": 186,
+      "test": 187,
+      "learned_split": true
+    },
+    "Executioner::evolution": {
+      "train": 2730,
+      "validation": 549,
+      "test": 636,
+      "learned_split": true
+    },
+    "Royal Recruits::evolution": {
+      "train": 1582,
+      "validation": 345,
+      "test": 358,
+      "learned_split": true
+    },
+    "Bats::evolution": {
+      "train": 1884,
+      "validation": 410,
+      "test": 347,
+      "learned_split": true
+    },
+    "Royal Ghost::evolution": {
+      "train": 2075,
+      "validation": 510,
+      "test": 481,
+      "learned_split": true
+    },
+    "Mega Knight::evolution": {
+      "train": 10906,
+      "validation": 2087,
+      "test": 2221,
+      "learned_split": true
+    },
+    "Skeleton Barrel::evolution": {
+      "train": 4249,
+      "validation": 1107,
+      "test": 1020,
+      "learned_split": true
+    },
+    "Wall Breakers::evolution": {
+      "train": 1766,
+      "validation": 420,
+      "test": 436,
+      "learned_split": true
+    },
+    "Royal Hogs::evolution": {
+      "train": 4515,
+      "validation": 1188,
+      "test": 1042,
+      "learned_split": true
+    },
+    "Goblin Giant::evolution": {
+      "train": 773,
+      "validation": 117,
+      "test": 146,
+      "learned_split": true
+    },
+    "Electro Dragon::evolution": {
+      "train": 2165,
+      "validation": 438,
+      "test": 464,
+      "learned_split": true
+    },
+    "Firecracker::evolution": {
+      "train": 7247,
+      "validation": 1403,
+      "test": 1486,
+      "learned_split": true
+    },
+    "Archer Queen::evolution": {
+      "train": 3596,
+      "validation": 1246,
+      "test": 1253,
+      "learned_split": true
+    },
+    "Electro Giant::evolution": {
+      "train": 1377,
+      "validation": 292,
+      "test": 238,
+      "learned_split": true
+    },
+    "Cannon::evolution": {
+      "train": 3084,
+      "validation": 682,
+      "test": 697,
+      "learned_split": true
+    },
+    "Mortar::evolution": {
+      "train": 2120,
+      "validation": 449,
+      "test": 370,
+      "learned_split": true
+    },
+    "Tesla::evolution": {
+      "train": 3895,
+      "validation": 751,
+      "test": 854,
+      "learned_split": true
+    },
+    "Furnace::evolution": {
+      "train": 3088,
+      "validation": 572,
+      "test": 619,
+      "learned_split": true
+    },
+    "Goblin Cage::evolution": {
+      "train": 1319,
+      "validation": 290,
+      "test": 301,
+      "learned_split": true
+    },
+    "Goblin Drill::evolution": {
+      "train": 909,
+      "validation": 182,
+      "test": 198,
+      "learned_split": true
+    },
+    "Goblin Barrel::evolution": {
+      "train": 3751,
+      "validation": 735,
+      "test": 835,
+      "learned_split": true
+    },
+    "Mirror::evolution": {
+      "train": 2518,
+      "validation": 700,
+      "test": 600,
+      "learned_split": true
+    },
+    "Zap::evolution": {
+      "train": 1755,
+      "validation": 341,
+      "test": 393,
+      "learned_split": true
+    },
+    "Giant Snowball::evolution": {
+      "train": 1879,
+      "validation": 374,
+      "test": 384,
+      "learned_split": true
+    },
+    "Knight::hero": {
+      "train": 6561,
+      "validation": 1368,
+      "test": 1412,
+      "learned_split": true
+    },
+    "Goblins::hero": {
+      "train": 976,
+      "validation": 219,
+      "test": 214,
+      "learned_split": true
+    },
+    "Giant::hero": {
+      "train": 1008,
+      "validation": 248,
+      "test": 175,
+      "learned_split": true
+    },
+    "Balloon::hero": {
+      "train": 2907,
+      "validation": 600,
+      "test": 604,
+      "learned_split": true
+    },
+    "Valkyrie::hero": {
+      "train": 9179,
+      "validation": 1779,
+      "test": 1864,
+      "learned_split": true
+    },
+    "Musketeer::hero": {
+      "train": 2405,
+      "validation": 450,
+      "test": 463,
+      "learned_split": true
+    },
+    "Wizard::hero": {
+      "train": 5254,
+      "validation": 1020,
+      "test": 963,
+      "learned_split": true
+    },
+    "Mini P.E.K.K.A::hero": {
+      "train": 6635,
+      "validation": 1311,
+      "test": 1415,
+      "learned_split": true
+    },
+    "Ice Wizard::hero": {
+      "train": 2592,
+      "validation": 543,
+      "test": 517,
+      "learned_split": true
+    },
+    "Dark Prince::hero": {
+      "train": 2001,
+      "validation": 415,
+      "test": 393,
+      "learned_split": true
+    },
+    "Bowler::hero": {
+      "train": 3112,
+      "validation": 665,
+      "test": 666,
+      "learned_split": true
+    },
+    "Ice Golem::hero": {
+      "train": 1178,
+      "validation": 224,
+      "test": 276,
+      "learned_split": true
+    },
+    "Mega Minion::hero": {
+      "train": 1697,
+      "validation": 302,
+      "test": 325,
+      "learned_split": true
+    },
+    "Electro Wizard::hero": {
+      "train": 3532,
+      "validation": 786,
+      "test": 881,
+      "learned_split": true
+    },
+    "Magic Archer::hero": {
+      "train": 1720,
+      "validation": 342,
+      "test": 339,
+      "learned_split": true
+    },
+    "Berserker::hero": {
+      "train": 1015,
+      "validation": 215,
+      "test": 201,
+      "learned_split": true
+    },
+    "Tombstone::hero": {
+      "train": 1446,
+      "validation": 245,
+      "test": 297,
+      "learned_split": true
+    },
+    "Barbarian Barrel::hero": {
+      "train": 1517,
+      "validation": 331,
+      "test": 364,
+      "learned_split": true
+    }
+  },
+  "supported_deck_keys": [
+    "Knight",
+    "Archers",
+    "Goblins",
+    "Giant",
+    "P.E.K.K.A",
+    "Minions",
+    "Balloon",
+    "Witch",
+    "Barbarians",
+    "Golem",
+    "Skeletons",
+    "Valkyrie",
+    "Skeleton Army",
+    "Bomber",
+    "Musketeer",
+    "Baby Dragon",
+    "Prince",
+    "Wizard",
+    "Mini P.E.K.K.A",
+    "Spear Goblins",
+    "Giant Skeleton",
+    "Hog Rider",
+    "Minion Horde",
+    "Ice Wizard",
+    "Royal Giant",
+    "Guards",
+    "Princess",
+    "Dark Prince",
+    "Three Musketeers",
+    "Lava Hound",
+    "Ice Spirit",
+    "Fire Spirit",
+    "Miner",
+    "Sparky",
+    "Bowler",
+    "Lumberjack",
+    "Battle Ram",
+    "Inferno Dragon",
+    "Ice Golem",
+    "Mega Minion",
+    "Dart Goblin",
+    "Goblin Gang",
+    "Electro Wizard",
+    "Elite Barbarians",
+    "Hunter",
+    "Executioner",
+    "Bandit",
+    "Royal Recruits",
+    "Night Witch",
+    "Bats",
+    "Royal Ghost",
+    "Ram Rider",
+    "Zappies",
+    "Rascals",
+    "Cannon Cart",
+    "Mega Knight",
+    "Skeleton Barrel",
+    "Flying Machine",
+    "Wall Breakers",
+    "Royal Hogs",
+    "Goblin Giant",
+    "Fisherman",
+    "Magic Archer",
+    "Electro Dragon",
+    "Firecracker",
+    "Mighty Miner",
+    "Elixir Golem",
+    "Battle Healer",
+    "Skeleton King",
+    "Archer Queen",
+    "Golden Knight",
+    "Monk",
+    "Skeleton Dragons",
+    "Mother Witch",
+    "Electro Spirit",
+    "Electro Giant",
+    "Phoenix",
+    "Little Prince",
+    "Goblin Demolisher",
+    "Goblin Machine",
+    "Suspicious Bush",
+    "Goblinstein",
+    "Rune Giant",
+    "Berserker",
+    "Boss Bandit",
+    "Ronin",
+    "Minion Giant",
+    "Barbarian King",
+    "Cannon",
+    "Goblin Hut",
+    "Mortar",
+    "Inferno Tower",
+    "Bomb Tower",
+    "Barbarian Hut",
+    "Tesla",
+    "Elixir Collector",
+    "X-Bow",
+    "Tombstone",
+    "Furnace",
+    "Goblin Cage",
+    "Goblin Drill",
+    "Fireball",
+    "Arrows",
+    "Rage",
+    "Rocket",
+    "Goblin Barrel",
+    "Freeze",
+    "Mirror",
+    "Lightning",
+    "Zap",
+    "Poison",
+    "Graveyard",
+    "The Log",
+    "Tornado",
+    "Clone",
+    "Earthquake",
+    "Barbarian Barrel",
+    "Heal Spirit",
+    "Giant Snowball",
+    "Royal Delivery",
+    "Void",
+    "Goblin Curse",
+    "Spirit Empress",
+    "Vines",
+    "Knight::evolution",
+    "Archers::evolution",
+    "Giant::evolution",
+    "P.E.K.K.A::evolution",
+    "Witch::evolution",
+    "Barbarians::evolution",
+    "Skeletons::evolution",
+    "Valkyrie::evolution",
+    "Skeleton Army::evolution",
+    "Bomber::evolution",
+    "Musketeer::evolution",
+    "Baby Dragon::evolution",
+    "Wizard::evolution",
+    "Minion Horde::evolution",
+    "Royal Giant::evolution",
+    "Princess::evolution",
+    "Ice Spirit::evolution",
+    "Lumberjack::evolution",
+    "Battle Ram::evolution",
+    "Inferno Dragon::evolution",
+    "Dart Goblin::evolution",
+    "Elite Barbarians::evolution",
+    "Hunter::evolution",
+    "Executioner::evolution",
+    "Royal Recruits::evolution",
+    "Bats::evolution",
+    "Royal Ghost::evolution",
+    "Mega Knight::evolution",
+    "Skeleton Barrel::evolution",
+    "Wall Breakers::evolution",
+    "Royal Hogs::evolution",
+    "Goblin Giant::evolution",
+    "Electro Dragon::evolution",
+    "Firecracker::evolution",
+    "Archer Queen::evolution",
+    "Electro Giant::evolution",
+    "Cannon::evolution",
+    "Mortar::evolution",
+    "Tesla::evolution",
+    "Furnace::evolution",
+    "Goblin Cage::evolution",
+    "Goblin Drill::evolution",
+    "Goblin Barrel::evolution",
+    "Mirror::evolution",
+    "Zap::evolution",
+    "Giant Snowball::evolution",
+    "Knight::hero",
+    "Goblins::hero",
+    "Giant::hero",
+    "Balloon::hero",
+    "Valkyrie::hero",
+    "Musketeer::hero",
+    "Wizard::hero",
+    "Mini P.E.K.K.A::hero",
+    "Ice Wizard::hero",
+    "Dark Prince::hero",
+    "Bowler::hero",
+    "Ice Golem::hero",
+    "Mega Minion::hero",
+    "Electro Wizard::hero",
+    "Magic Archer::hero",
+    "Berserker::hero",
+    "Tombstone::hero",
+    "Barbarian Barrel::hero"
+  ],
+  "required_key_coverage": {
+    "Barbarian King": {
+      "coverage": {
+        "train": 2921,
+        "validation": 877,
+        "test": 824,
+        "learned_split": true
+      },
+      "heldout": {
+        "accuracy": 0.6152912621359223,
+        "log_loss": 0.6703066113832505,
+        "brier": 0.23864661193866216,
+        "auc": 0.6281223489490055,
+        "confusion": [
+          [
+            507,
+            317
+          ],
+          [
+            317,
+            507
+          ]
+        ]
+      },
+      "passed": true
+    },
+    "Archer Queen::evolution": {
+      "coverage": {
+        "train": 3596,
+        "validation": 1246,
+        "test": 1253,
+        "learned_split": true
+      },
+      "heldout": {
+        "accuracy": 0.5602553870710295,
+        "log_loss": 0.6840472207113474,
+        "brier": 0.24524273971199295,
+        "auc": 0.592717302894442,
+        "confusion": [
+          [
+            702,
+            551
+          ],
+          [
+            551,
+            702
+          ]
+        ]
+      },
+      "passed": true
+    },
+    "Giant::evolution": {
+      "coverage": {
+        "train": 1519,
+        "validation": 411,
+        "test": 372,
+        "learned_split": true
+      },
+      "heldout": {
+        "accuracy": 0.553763440860215,
+        "log_loss": 0.6868705530481362,
+        "brier": 0.24678874354252986,
+        "auc": 0.5798502717077119,
+        "confusion": [
+          [
+            206,
+            166
+          ],
+          [
+            166,
+            206
+          ]
+        ]
+      },
+      "passed": true
+    },
+    "Mirror::evolution": {
+      "coverage": {
+        "train": 2518,
+        "validation": 700,
+        "test": 600,
+        "learned_split": true
+      },
+      "heldout": {
+        "accuracy": 0.615,
+        "log_loss": 0.6495100725860774,
+        "brier": 0.22898948666240082,
+        "auc": 0.6658638888888889,
+        "confusion": [
+          [
+            369,
+            231
+          ],
+          [
+            231,
+            369
+          ]
+        ]
+      },
+      "passed": true
+    }
+  },
+  "selected_trees": 1187,
   "caveat": "Échantillon de joueurs suivis, niveaux comparables. Les niveaux, troupes de tour et compétences individuelles ne sont pas des entrées du modèle.",
+  "previous_model_available": true,
   "comparison_previous": {
-    "previous_version": "20261007T235458Z",
-    "battles": 25327,
-    "fresh_battles": 1344,
+    "battles": 5569,
+    "previous_version": "20261008T010423Z",
+    "fresh_battles": 5569,
     "previous": {
-      "accuracy": 0.6230110159118727,
-      "log_loss": 0.637722226269045,
-      "brier": 0.22390526210544165,
-      "auc": 0.6815032502361511,
+      "accuracy": 0.6018136110612318,
+      "log_loss": 0.6552552385551744,
+      "brier": 0.2320370364867108,
+      "auc": 0.650045168659164,
       "confusion": [
         [
-          15762,
-          9565
+          3351,
+          2218
         ],
         [
-          9531,
-          15796
+          2217,
+          3352
         ]
       ]
     },
     "candidate": {
-      "accuracy": 0.6352904015477554,
-      "log_loss": 0.6310954168096423,
-      "brier": 0.22080675970824762,
-      "auc": 0.6934336397198696,
+      "accuracy": 0.6045070928353384,
+      "log_loss": 0.6526069708717597,
+      "brier": 0.23066900893064776,
+      "auc": 0.6556192910624417,
       "confusion": [
         [
-          16093,
-          9234
+          3366,
+          2203
         ],
         [
-          9240,
-          16087
+          2202,
+          3367
         ]
       ]
     }
   },
-  "model_version": "20261008T010423Z",
-  "model_sha256": "98ab44cf6b15c95938716803a12ec22aabc072a38de3e7449d6988e51621073c",
-  "promotion_eligible": true,
-  "initial_holdout": {
-    "test": {
-      "accuracy": 0.6412277266496965,
-      "log_loss": 0.6241623815879991,
-      "brier": 0.21769365641671237,
-      "auc": 0.7039575871053023,
-      "confusion": [
-        [
-          13085,
-          7343
-        ],
-        [
-          7315,
-          13113
-        ]
-      ]
-    },
-    "split": {
-      "battles": 20428,
-      "from": "20261007T180912.000Z",
-      "to": "20261008T003925.000Z",
-      "ids_sha256": "caa9e0144ce5cec7387fd0fe7bc974af2b38cc72527802f165e8a7771edfd847"
-    },
-    "comparison_previous": {
-      "battles": 20428,
-      "previous_version": "20261007T235458Z",
-      "fresh_battles": 460,
-      "previous": {
-        "accuracy": 0.6303847660074408,
-        "log_loss": 0.631060775250112,
-        "brier": 0.22088119552813668,
-        "auc": 0.692406805360009,
-        "confusion": [
-          [
-            12861,
-            7567
-          ],
-          [
-            7534,
-            12894
-          ]
-        ]
-      },
-      "candidate": {
-        "accuracy": 0.6412277266496965,
-        "log_loss": 0.6241623815879991,
-        "brier": 0.21769365641671237,
-        "auc": 0.7039575871053023,
-        "confusion": [
-          [
-            13085,
-            7343
-          ],
-          [
-            7315,
-            13113
-          ]
-        ]
-      }
-    }
-  },
-  "frozen_model_audit": {
-    "at": "2026-10-08T01:09:00.667866+00:00",
-    "additional_test_battles": 4899,
-    "excluded": {
-      "niveaux_desequilibres": 22372,
-      "mode_special": 22988,
-      "deck_ou_activation_incompatible": 2
-    },
-    "protocol": "Tous les combats admissibles depuis la borne de test initiale. Aucun apprentissage, changement de paramètres ni recalibration. Le jeu de données à l’entraînement et sa référence de méta restent inchangés."
-  },
-  "previous_model_available": true
+  "scoreable_reference_battles": 55135,
+  "model_version": "20261211T030223Z",
+  "model_sha256": "7af1be8c2e6d236128f14edd0d4bde04bdcdad4a9b2a70d76ff2ce833cc8a441",
+  "browser_fixture_count": 150,
+  "promotion_eligible": true
 }

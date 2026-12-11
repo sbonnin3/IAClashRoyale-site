@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-08T02:03:07.734924+00:00",
+  "updatedAt": "2026-12-11T03:02:21.348783+00:00",
   "metaSince": "20261007T000000.000Z",
   "configuredMetaSince": "20261007T000000.000Z",
   "source": "Journaux de combats de l’API officielle Clash Royale",
@@ -95,24 +95,25 @@
       "modelPath": "model.json",
       "metaPath": "meta-decks.json",
       "reportPath": "training-report.json",
-      "modelVersion": "20261008T010423Z",
+      "modelVersion": "20261211T030223Z",
       "metrics": {
-        "accuracy": 0.6352904015477554,
-        "log_loss": 0.6310954168096423,
-        "brier": 0.22080675970824762,
-        "auc": 0.6934336397198696,
+        "accuracy": 0.5970862048119937,
+        "log_loss": 0.6596362304761509,
+        "brier": 0.23389483544119133,
+        "auc": 0.6422475006044852,
         "confusion": [
           [
-            16093,
-            9234
+            4938,
+            3333
           ],
           [
-            9240,
-            16087
+            3332,
+            4939
           ]
         ]
       },
-      "sourceBattles": 136184
+      "sourceBattles": 55135,
+      "metaSince": "20261209T000000.000Z"
     },
     "api-72000533": {
       "status": "ready",
